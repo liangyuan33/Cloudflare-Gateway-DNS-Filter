@@ -2,8 +2,8 @@ name: Cloudflare Gateway DNS Filter (Block + Allow)
 
 on:
   push:
-  # schedule:
-  #   - cron: "0 0 * * 5"   # Every Friday midnight UTC
+  schedule:
+    - cron: "0 6 * * 5"   # Every Friday at 14:00 Beijing time (UTC+8)
   workflow_dispatch:
 
 jobs:
