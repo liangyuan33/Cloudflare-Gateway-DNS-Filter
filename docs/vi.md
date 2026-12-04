@@ -1,4 +1,4 @@
-**[English](../README.md)** | **[简体中文](../README.zh-CN.md)** | **[Tiếng Việt](vi.md)**
+**[English](../README.en.md)** | **[简体中文](../README.md)** | **[Tiếng Việt](vi.md)**
 
 ![Cloudflare Gateway](https://github.com/luxysiv/Cloudflare-Gateway-Pihole/assets/46205571/b8b7b12b-2fd8-4978-8e3c-2472a4167acb)
 
